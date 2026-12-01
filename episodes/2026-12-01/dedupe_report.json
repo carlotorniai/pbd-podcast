@@ -1,0 +1,48 @@
+{
+  "target_date": "2026-12-01",
+  "window_days": 7,
+  "ledger_stories": 14,
+  "results": [
+    {
+      "n": 1,
+      "headline": "Summit and Akeso's ivonescimab beats Keytruda plus chemotherapy on progression free survival in Phase 3 HARMONi-3 in first line squamous lung cancer",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "FDA tells Candel its planned BLA for aglatimagene besadenovec in localized prostate cancer is insufficient for filing",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 3,
+      "headline": "Novartis' Rhapsido, remibrutinib, hits in one of two Phase 3 hidradenitis suppurativa trials",
+      "verdict": "REVIEWED",
+      "hits": [
+        {
+          "level": "REVIEW",
+          "why": "partial overlap with 2026-11-26#3 (\"Bristol Myers Squibb's Sotyktu, deucravacitinib, hits in one of two Phase 3 lupus trials\"); shared []"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "headline": "Drugmakers weigh risk that Trump and Democrats write most favored nation pricing deals into law",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "FDA approves US manufacturing for Coherus' Loqtorzi, toripalimab, completing transfer from China",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 6,
+      "headline": "Shanghai ADC developer Allink Biotherapeutics raises over 70 million dollars in Series B",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}
