@@ -1,0 +1,49 @@
+{
+  "target_date": "2026-12-02",
+  "window_days": 7,
+  "ledger_stories": 16,
+  "results": [
+    {
+      "n": 1,
+      "headline": "Lundbeck's bexicaserin cuts seizures 47 percent in Phase 3 DEEp OCEAN trial in developmental and epileptic encephalopathies",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "Sara Brenner named acting FDA commissioner again, replacing Kyle Diamantas",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 3,
+      "headline": "J&J's oral IL-23 receptor blocker Icotyde, icotrokinra, meets primary endpoint in Phase 2b ICONIC-CD Crohn's disease study",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "AbbVie moves 5-HT2A agonist bretisilocin into Phase 3 for major depressive disorder after Phase 2 results",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "FDA accepts Xenon's NDA for azetukalner in focal seizures, with a September 2027 decision date",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 6,
+      "headline": "Vaxcyte's 31-valent pneumococcal vaccine VAX-31 posts mixed infant Phase 2 immunogenicity against Prevnar 20",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 7,
+      "headline": "FDA approves Azurity and PolyPid's Bacfenssi, a doxycycline paste to reduce surgical site infections after colorectal surgery",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}
