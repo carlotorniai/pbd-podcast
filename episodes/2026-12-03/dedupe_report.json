@@ -1,0 +1,37 @@
+{
+  "target_date": "2026-12-03",
+  "window_days": 7,
+  "ledger_stories": 18,
+  "results": [
+    {
+      "n": 1,
+      "headline": "argenx's empasiprubart matches IVIG and beats it on grip strength in Phase 3 Empassion trial in multifocal motor neuropathy",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "FDA approves a higher 25 mg dose of Novo Nordisk's Ozempic pill, oral semaglutide, for type 2 diabetes",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 3,
+      "headline": "J&J reports two year SunRISe-1 Cohort 4 data for Inlexzo in papillary only high risk bladder cancer",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "Alterome raises up to 140 million dollars in Series C to advance KRAS inhibitor ALTA3263",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "CatalYm raises about 150 million dollars in Series E for GDF-15 antibody visugromab",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}
