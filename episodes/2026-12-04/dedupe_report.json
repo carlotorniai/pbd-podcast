@@ -1,0 +1,37 @@
+{
+  "target_date": "2026-12-04",
+  "window_days": 7,
+  "ledger_stories": 18,
+  "results": [
+    {
+      "n": 1,
+      "headline": "Biogen's litifilimab misses in two Phase 3 systemic lupus trials but hits in cutaneous lupus",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "FDA grants accelerated approval to Deciphera and Ono's Velexbru, tirabrutinib, in relapsed primary CNS lymphoma",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 3,
+      "headline": "J&J's erda-iDRS, intravesical erdafitinib, beats chemotherapy on disease free survival in Phase 3 MoonRISe-1",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "Arrowhead's RNAi obesity drug ARO-ALK7 doubles weight loss of low dose tirzepatide at 24 weeks",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "Crescent Biopharma prices 250 million dollar share offering for PD-1 VEGF bispecific and ADC pipeline",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}
