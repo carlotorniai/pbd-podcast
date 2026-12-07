@@ -1,0 +1,43 @@
+{
+  "target_date": "2026-12-07",
+  "window_days": 7,
+  "ledger_stories": 23,
+  "results": [
+    {
+      "n": 1,
+      "headline": "Bristol Myers Squibb opens a 530 million dollar AI enabled R&D site in San Diego focused on targeted protein degraders",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "INET working paper finds NIH funded research tied to more than 99 percent of 619 novel drugs approved from 2010 to 2024",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 3,
+      "headline": "ICCR faith based investors file proposals asking AbbVie, Lilly, J&J, Merck and Pfizer to report how R&D costs drive drug prices",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "Novo Nordisk cuts 31 more jobs at its former Catalent plant in Bloomington, Indiana, bringing 2026 cuts there to 431",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "Shanghai's JeYou Pharmaceutical closes 255 million dollar Series B led by Vivo Capital, its second megaround of 2026",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 6,
+      "headline": "Google releases MedGemma 2, an open health AI model developers can host and adapt on their own infrastructure",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}
