@@ -1,0 +1,42 @@
+{
+  "target_date": "2026-12-08",
+  "window_days": 7,
+  "ledger_stories": 29,
+  "results": [
+    {
+      "n": 1,
+      "headline": "Lilly's retatrutide beats Zepbound head to head in Phase 3 TRIUMPH-5, with 25.7 percent weight loss at 80 weeks",
+      "verdict": "REVIEWED",
+      "hits": [
+        {
+          "level": "REVIEW",
+          "why": "partial overlap with 2026-12-04#4 (\"Arrowhead's RNAi obesity drug ARO-ALK7 doubles weight loss of low dose tirzepatide at 24 weeks\"); shared ['tirzepatide', 'zepbound']"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "headline": "Kymera's oral STAT6 degrader KT-621 posts Dupixent-like Phase 2b efficacy in atopic dermatitis",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 3,
+      "headline": "Elrexfio and Lunsumio lead Phase 3 late-breaking abstracts released for ASH 2026",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "Disc Medicine's bitopertin APOLLO Phase 3 data in protoporphyria picked as ASH late-breaker ahead of NDA resubmission",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "Switzerland weighs drug pricing overhaul and delays decision over US trade pressure",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}
