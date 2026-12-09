@@ -1,0 +1,42 @@
+{
+  "target_date": "2026-12-09",
+  "window_days": 7,
+  "ledger_stories": 28,
+  "results": [
+    {
+      "n": 1,
+      "headline": "J&J forecasts 5 to 6 percent sales growth in 2027, below expectations, and 7 to 9 percent annual growth through 2032",
+      "verdict": "REVIEWED",
+      "hits": [
+        {
+          "level": "REVIEW",
+          "why": "partial overlap with 2026-12-02#3 (\"J&J's oral IL-23 receptor blocker Icotyde, icotrokinra, meets primary endpoint in Phase 2b ICONIC-CD Crohn's disease study\"); shared ['icotyde', 'johnson  johnson']"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "headline": "FDA asks Cogent for liver safety REMS on bezuclastinib in non-advanced systemic mastocytosis, likely delaying December 30 decision",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 3,
+      "headline": "BIO, Novartis and others ask Treasury to narrow COINS outbound investment rule to protect China licensing deals",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "Epana launches with 118 million dollar Series A to pursue curative immune disease therapies using its GAIA AI system",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "Vivace raises 140 million dollar Series E to take Hippo pathway drug VT3989 into Phase 3 in mesothelioma",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}
