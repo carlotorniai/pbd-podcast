@@ -1,0 +1,37 @@
+{
+  "target_date": "2026-12-10",
+  "window_days": 7,
+  "ledger_stories": 26,
+  "results": [
+    {
+      "n": 1,
+      "headline": "Sanofi cuts its clinical pipeline from 77 to 61 projects in an R&D reset focused on immunology, rare diseases and vaccines",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "Roche buys Progentos for up to 1.45 billion dollars to add oral remyelination drug PRO-1562 for multiple sclerosis",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 3,
+      "headline": "Suzhou Ribo signs licensing deal worth up to 4.4 billion dollars with Sobi for up to six RNA drug programs",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "Enara Bio raises 117 million dollar Series C co-led by Novartis Venture Fund and Schroders Capital to take dark genome T cell engager ENA101 into the clinic",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "Pheno Therapeutics raises 24 million dollar Series A first close for GPR17 myelin repair drug PTD802",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}
