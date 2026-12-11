@@ -1,0 +1,37 @@
+{
+  "target_date": "2026-12-11",
+  "window_days": 7,
+  "ledger_stories": 26,
+  "results": [
+    {
+      "n": 1,
+      "headline": "Bristol Myers Squibb agrees to buy Halia Therapeutics for 1.8 billion dollars to add NLRP3 inhibitor ofirnoflast for lower risk MDS",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "FDA approves J&J's Tecvayli, teclistamab, as monotherapy after one prior line and Talvey, talquetamab, with Darzalex Faspro in earlier line myeloma",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 3,
+      "headline": "Otsuka and Ionis detail Phase 3 win for ulefnersen in FUS ALS, with 72 percent lower risk of death or disease progression events",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "Voyager discontinues tau antibody VY7523 in Alzheimer's after it fails to slow tau tangle spread",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "MBX Biosciences prices 400 million dollar share offering at 76 dollars a share",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}
