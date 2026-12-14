@@ -1,0 +1,37 @@
+{
+  "target_date": "2026-12-14",
+  "window_days": 7,
+  "ledger_stories": 26,
+  "results": [
+    {
+      "n": 1,
+      "headline": "FDA rejects Vanda's Quimilza, imsidolimab, for generalized pustular psoriasis over third party manufacturing issues",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "BioNTech and the founders' new company Arife call off planned mRNA licensing deal",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 3,
+      "headline": "Pinnacle Medicines goes public through reverse merger with Artiva, backed by 190 million dollar private placement",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "Umoja's in vivo CD22 CAR T UB-VV400 shows complete responses in lymphoma at ASH",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "InnoCare's BCL2 inhibitor mesutoclax posts high response rates in higher risk MDS and lymphoma at ASH",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}
