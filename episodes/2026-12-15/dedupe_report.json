@@ -1,0 +1,43 @@
+{
+  "target_date": "2026-12-15",
+  "window_days": 7,
+  "ledger_stories": 25,
+  "results": [
+    {
+      "n": 1,
+      "headline": "Milvexian from BMS and J&J misses its primary goal in the 12,523 patient LIBREXIA Stroke trial",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "AstraZeneca reported close to buying Rhythm Pharmaceuticals for more than 10 billion dollars",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 3,
+      "headline": "Cabaletta pauses all trials of its autoimmune CAR-T rese-cel after a patient death",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "FDA approves Saol's Kindosys, the first treatment for pyruvate dehydrogenase complex deficiency",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "CHMP advises refusing Merck KGaA's Pimjetmi because of a rival's orphan exclusivity",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 6,
+      "headline": "Arrowhead sells its priority review voucher for 210 million dollars ahead of a planned Redemplo launch",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}
