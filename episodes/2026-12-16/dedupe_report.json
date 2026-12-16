@@ -1,0 +1,48 @@
+{
+  "target_date": "2026-12-16",
+  "window_days": 7,
+  "ledger_stories": 26,
+  "results": [
+    {
+      "n": 1,
+      "headline": "FDA approves Grail's Galleri, the first multi-cancer detection blood test, for adults 50 and older",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "AstraZeneca signs agreement to buy Rhythm Pharmaceuticals for up to 11.2 billion dollars",
+      "verdict": "FOLLOWUP",
+      "hits": [
+        {
+          "level": "FOLLOWUP",
+          "why": "declared follow up of 2026-12-15#2 with new fact"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "headline": "Novartis wins FDA approval for Khondaya, ianalumab, the first targeted Sj\u00f6gren's drug, with a label limited to severe disease",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "Merck's TL1A antibody tulisokibart succeeds in Phase 3 ulcerative colitis but misses in a Phase 2 rheumatoid arthritis trial",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "Praxis receives FDA complete response letter for relutrigine in SCN2A and SCN8A epilepsies",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 6,
+      "headline": "AbbVie's Rinvoq meets its main goal in Phase 3 in biologic-experienced hidradenitis suppurativa",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}

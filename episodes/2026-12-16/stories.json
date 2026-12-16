@@ -1,0 +1,95 @@
+[
+  {
+    "headline": "FDA approves Grail's Galleri, the first multi-cancer detection blood test, for adults 50 and older",
+    "keywords": [
+      "Grail",
+      "Galleri",
+      "PATHFINDER 2",
+      "NHS-Galleri",
+      "multi-cancer detection",
+      "Michelle Tarver"
+    ],
+    "urls": [
+      "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+      "https://oncodaily.com/fda-approvals/galleri-grail-654063"
+    ]
+  },
+  {
+    "headline": "AstraZeneca signs agreement to buy Rhythm Pharmaceuticals for up to 11.2 billion dollars",
+    "keywords": [
+      "AstraZeneca",
+      "Rhythm Pharmaceuticals",
+      "Imcivree",
+      "setmelanotide",
+      "Alexion",
+      "Soliris",
+      "H.C. Wainwright"
+    ],
+    "urls": [
+      "https://www.biospace.com/business/astrazenecas-rhythm-rare-disease-buy-is-signed-sealed-delivered-for-11-2b",
+      "https://www.fiercepharma.com/pharma/astrazeneca-inks-101b-rhythm-buyout-rare-obesity-franchise"
+    ],
+    "follow_up_of": "2026-12-15#2",
+    "new_fact": "On December 15, 2026 AstraZeneca and Rhythm announced a signed agreement: 128 dollars a share upfront (10.1 billion dollars) plus a 14 dollar contingent value right, closing expected in the first half of 2027."
+  },
+  {
+    "headline": "Novartis wins FDA approval for Khondaya, ianalumab, the first targeted Sjögren's drug, with a label limited to severe disease",
+    "keywords": [
+      "Novartis",
+      "Khondaya",
+      "ianalumab",
+      "Sjögren's",
+      "NEPTUNUS-1",
+      "NEPTUNUS-2",
+      "Jefferies"
+    ],
+    "urls": [
+      "https://www.biospace.com/fda/novartis-wins-fda-nod-for-1st-targeted-sjogrens-drug-but-narrow-label-could-limit-uptake",
+      "https://www.fiercepharma.com/pharma/novartis-wins-first-fda-approval-sjogrens-khondaya-catch"
+    ]
+  },
+  {
+    "headline": "Merck's TL1A antibody tulisokibart succeeds in Phase 3 ulcerative colitis but misses in a Phase 2 rheumatoid arthritis trial",
+    "keywords": [
+      "Merck & Co",
+      "tulisokibart",
+      "MK-7240",
+      "TL1A",
+      "ATLAS-UC",
+      "Prometheus Biosciences",
+      "BMO Capital Markets"
+    ],
+    "urls": [
+      "https://www.fiercebiotech.com/biotech/mercks-11b-prometheus-bet-sparks-phase-3-ulcerative-colitis-win",
+      "https://www.benzinga.com/markets/biotech/26/12/64157575/merck-reports-phase-3-success-in-ulcerative-colitis-but-misses-rheumatoid-arthritis-goal"
+    ]
+  },
+  {
+    "headline": "Praxis receives FDA complete response letter for relutrigine in SCN2A and SCN8A epilepsies",
+    "keywords": [
+      "Praxis Precision Medicines",
+      "relutrigine",
+      "EMBOLD",
+      "EMERALD",
+      "SCN2A",
+      "SCN8A"
+    ],
+    "urls": [
+      "https://www.biospace.com/press-releases/praxis-precision-medicines-provides-regulatory-and-clinical-update"
+    ]
+  },
+  {
+    "headline": "AbbVie's Rinvoq meets its main goal in Phase 3 in biologic-experienced hidradenitis suppurativa",
+    "keywords": [
+      "AbbVie",
+      "Rinvoq",
+      "upadacitinib",
+      "Step-Up HS",
+      "hidradenitis suppurativa",
+      "Citi"
+    ],
+    "urls": [
+      "https://www.fiercepharma.com/pharma/abbvies-rinvoq-scores-phase-3-win-heating-competition-hs-race"
+    ]
+  }
+]
