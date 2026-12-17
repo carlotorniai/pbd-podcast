@@ -1,0 +1,43 @@
+{
+  "target_date": "2026-12-17",
+  "window_days": 7,
+  "ledger_stories": 27,
+  "results": [
+    {
+      "n": 1,
+      "headline": "European Commission authorizes Lilly's Foundayo, orforglipron, for weight management and type 2 diabetes",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "Harmony Biosciences to buy Neurelis, maker of Valtoco, for up to 1.135 billion dollars",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 3,
+      "headline": "GSK to acquire Clement Therapeutics and its TSLP and IL-33 bispecific CMT-133 for up to about 1.4 billion dollars",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "Xenon's azetukalner succeeds in the Phase 3 X-NOVA2 trial in major depressive disorder",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "Merck's Lipfendra, enlicitide, with rosuvastatin meets its goals in the Phase 3 CORALreef Combination trial",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 6,
+      "headline": "Lawmakers introduce a bill to block prediction market bets on clinical trials and drug approvals",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}
