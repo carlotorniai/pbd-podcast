@@ -1,0 +1,37 @@
+{
+  "target_date": "2026-12-18",
+  "window_days": 7,
+  "ledger_stories": 28,
+  "results": [
+    {
+      "n": 1,
+      "headline": "FDA approves Novo Nordisk's Glemway, the semaglutide and cagrilintide combination formerly called CagriSema, for chronic weight management",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "Moderna and Merck's personalized mRNA vaccine intismeran autogene passes an early efficacy check in muscle invasive bladder cancer",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 3,
+      "headline": "Airfield Bio launches with a 285 million dollar Series A to develop the COPD bispecific AB-6725 licensed from Newsoara",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "Elion Therapeutics' once weekly antifungal turletricin meets the primary goal of the Phase 2b Trust-1 trial in HIV associated cryptococcal meningitis",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "Boehringer Ingelheim drops the OSE partnered SIRP alpha antibody BI 770371 after Phase 1b cancer data",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}
