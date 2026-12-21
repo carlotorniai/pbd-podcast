@@ -1,0 +1,48 @@
+{
+  "target_date": "2026-12-21",
+  "window_days": 7,
+  "ledger_stories": 28,
+  "results": [
+    {
+      "n": 1,
+      "headline": "FDA proposes first major overhaul of its clinical trial rules in nearly 40 years and picks nine pairs for an expedited IND pilot",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "Senate sends health package with Medicaid pharmacy benefit manager reforms to President Trump",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 3,
+      "headline": "Innovent to buy Puhe Biopharma for 1.5 billion yuan in cash plus contingent payments",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "FDA accepts Arrowhead's Redemplo, plozasiran, application in severe hypertriglyceridemia with a May 2, 2027 decision date",
+      "verdict": "FOLLOWUP",
+      "hits": [
+        {
+          "level": "FOLLOWUP",
+          "why": "declared follow up of 2026-12-15#6 with new fact"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "headline": "Amylyx submits avexitide to the FDA for post-bariatric hypoglycemia",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 6,
+      "headline": "Japan approves Padcev with Keytruda around surgery for cisplatin-ineligible muscle invasive bladder cancer",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}
