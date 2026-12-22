@@ -1,0 +1,43 @@
+{
+  "target_date": "2026-12-22",
+  "window_days": 7,
+  "ledger_stories": 29,
+  "results": [
+    {
+      "n": 1,
+      "headline": "AbbVie pays Raynovent 150 million dollars upfront for the every-two-weeks GLP-1 and GIP agonist RAY1225",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "Amgen signs a siRNA delivery collaboration with Souffle Therapeutics worth about 7 billion dollars",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 3,
+      "headline": "FDA approves Hikma's first generic of Spravato, esketamine nasal spray",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "Incyte's Opzelura cream splits its Phase 3 TRuE-HS trials in mild to moderate hidradenitis suppurativa",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "Ipsen licenses a preclinical blood cancer ADC from Corellia in a deal worth up to 880 million dollars",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 6,
+      "headline": "cAMPfield licenses Salubris's oral alpha4beta7 integrin inhibitor for IBD in a deal worth up to 825 million dollars",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}
