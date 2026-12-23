@@ -1,0 +1,43 @@
+{
+  "target_date": "2026-12-23",
+  "window_days": 7,
+  "ledger_stories": 29,
+  "results": [
+    {
+      "n": 1,
+      "headline": "FDA grants accelerated approval to Gilead and Kite's Zenddmya, anitocabtagene autoleucel, in heavily pretreated multiple myeloma",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "AstraZeneca ends development of PD-1 CTLA-4 bispecific volrustomig after Phase 3 futility analysis",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 3,
+      "headline": "AstraZeneca licenses an inhaled antisense oligonucleotide from Israel's SpliSense in a deal worth up to 440 million dollars",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "FDA approves Viatris's Kladglo, a fast acting meloxicam, for moderate to severe acute pain",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "China's NHSA will let drugmakers propose their own launch prices for novel drugs from January 2027",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 6,
+      "headline": "Formation Bio licenses Medivir's cathepsin K inhibitor MIV-711 for up to 397.5 million dollars",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}
