@@ -1,0 +1,22 @@
+[
+ {"headline": "FDA accepts Compass Pathways' COMP360 psilocybin application in treatment-resistant depression with a speedy review and a decision by July 4",
+  "keywords": ["Compass Pathways", "COMP360", "psilocybin", "treatment-resistant depression", "national priority voucher", "Spravato"],
+  "urls": ["https://www.biopharmadive.com/news/compass-fda-psychedelic-depression-review-approval-application-accepted/886725/"]},
+ {"headline": "Pfizer signs an induced proximity discovery pact with China's HitGen worth more than 250 million dollars per program",
+  "keywords": ["Pfizer", "HitGen", "induced proximity", "molecular glue", "Arvinas", "Halda Therapeutics"],
+  "urls": ["https://www.fiercebiotech.com/biotech/pfizer-taps-hitgen-250m-program-induced-proximity-pact"]},
+ {"headline": "FDA grants priority review to Merck and Moderna's intismeran autogene with Keytruda in resected melanoma, decision by June 28, 2027",
+  "keywords": ["Merck", "Moderna", "intismeran autogene", "Keytruda", "pembrolizumab", "INTerpath-001", "melanoma"],
+  "urls": ["https://www.pharmexec.com/view/daily-fda-grants-priority-review-intismeran-plus-keytruda", "https://www.biopharmadive.com/news/cullinan-bispecific-autoimmune-intismeran-fda-regeneron-pnh-incyte/886540/"],
+  "follow_up_of": "2026-12-18#2",
+  "new_fact": "FDA accepted the BLA with priority review and set a June 28, 2027 action date, announced December 22, 2026, after the December 18 episode covered the bladder cancer interim efficacy check."},
+ {"headline": "Italy's competition authority finds Genentech, Novartis, Samsung Bioepis and Biogen breached EU law over a Lucentis biosimilar delay",
+  "keywords": ["AGCM", "Italian Competition Authority", "Genentech", "Novartis", "Samsung Bioepis", "Biogen", "Lucentis", "ranibizumab", "Byooviz"],
+  "urls": ["https://www.fiercepharma.com/pharma/italian-antitrust-regulator-finds-genentech-novartis-and-2-other-pharmas-guilty-pay-delay"]},
+ {"headline": "FDA approves Apiject's Yairpa glycopyrrolate, the first prefilled injection made with blow-fill-seal",
+  "keywords": ["Apiject", "Yairpa", "glycopyrrolate", "blow-fill-seal", "Ritedose"],
+  "urls": ["https://www.contractpharma.com/breaking-news/fda-approves-apiject-nda-for-injection-manufactured-with-blow-fill-seal/"]},
+ {"headline": "Bayer and Vanderbilt Health form an alliance to speed clinical trial design and patient identification",
+  "keywords": ["Bayer", "Vanderbilt Health", "Christoph Koenen", "trial feasibility"],
+  "urls": ["https://www.fiercebiotech.com/cro/bayer-and-vanderbilt-health-announce-alliance-expand-trial-access"]}
+]

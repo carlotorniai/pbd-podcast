@@ -1,0 +1,48 @@
+{
+  "target_date": "2026-12-24",
+  "window_days": 7,
+  "ledger_stories": 29,
+  "results": [
+    {
+      "n": 1,
+      "headline": "FDA accepts Compass Pathways' COMP360 psilocybin application in treatment-resistant depression with a speedy review and a decision by July 4",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "Pfizer signs an induced proximity discovery pact with China's HitGen worth more than 250 million dollars per program",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 3,
+      "headline": "FDA grants priority review to Merck and Moderna's intismeran autogene with Keytruda in resected melanoma, decision by June 28, 2027",
+      "verdict": "FOLLOWUP",
+      "hits": [
+        {
+          "level": "FOLLOWUP",
+          "why": "declared follow up of 2026-12-18#2 with new fact"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "headline": "Italy's competition authority finds Genentech, Novartis, Samsung Bioepis and Biogen breached EU law over a Lucentis biosimilar delay",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "FDA approves Apiject's Yairpa glycopyrrolate, the first prefilled injection made with blow-fill-seal",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 6,
+      "headline": "Bayer and Vanderbilt Health form an alliance to speed clinical trial design and patient identification",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}
