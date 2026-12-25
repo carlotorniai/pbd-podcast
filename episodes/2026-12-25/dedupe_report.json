@@ -1,0 +1,37 @@
+{
+  "target_date": "2026-12-25",
+  "window_days": 7,
+  "ledger_stories": 29,
+  "results": [
+    {
+      "n": 1,
+      "headline": "China's NMPA approves Kelun-Biotech's lunbotinib, the first homegrown highly selective RET inhibitor, in RET fusion-positive lung cancer",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "Disc Medicine resubmits its bitopertin NDA in erythropoietic and X-linked protoporphyria with Phase 3 APOLLO data",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 3,
+      "headline": "Japan approves Incyte's Niktimvo, axatilimab, for steroid-refractory chronic graft-versus-host disease",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "FDA grants orphan drug designation to Vivacta and Grit Bio's in vivo CD19 CAR-T GT801 in systemic sclerosis",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "Vogenx submits an IND for SGLT1 inhibitor mizagliflozin in gastroparesis",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}
