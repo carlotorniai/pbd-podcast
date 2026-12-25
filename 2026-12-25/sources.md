@@ -1,0 +1,5 @@
+- China approves Kelun-Biotech's lunbotinib in RET fusion-positive lung cancer: https://biospace.com/press-releases/kelun-biotech-announces-nmpa-approval-of-lunbotinib-fumarate-capsules-for-the-treatment-of-ret-fusion-positive-nsclc
+- Disc Medicine resubmits the bitopertin NDA with Phase 3 APOLLO data: https://www.biospace.com/press-releases/disc-medicine-announces-resubmission-of-new-drug-application-to-fda-for-bitopertin-in-erythropoietic-protoporphyria-and-x-linked-protoporphyria
+- Japan approves Incyte's Niktimvo, axatilimab, in chronic GVHD: https://finance.yahoo.com/healthcare/articles/incyte-japan-announces-approval-niktimvo-051500532.html
+- FDA orphan drug designation for Vivacta and Grit Bio's in vivo CAR-T GT801 in systemic sclerosis: https://www.biospace.com/press-releases/grit-bio-and-vivacta-bio-announce-that-fda-granted-orphan-drug-designation-to-in-vivo-car-t-therapy-gt801-in-systemic-sclerosis
+- Vogenx submits IND for mizagliflozin in gastroparesis: https://www.biospace.com/press-releases/vogenx-submits-investigational-new-drug-application-to-the-fda-for-mizagliflozin-in-gastroparesis
