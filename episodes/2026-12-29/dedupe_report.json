@@ -1,0 +1,43 @@
+{
+  "target_date": "2026-12-29",
+  "window_days": 7,
+  "ledger_stories": 23,
+  "results": [
+    {
+      "n": 1,
+      "headline": "FDA accepts Rafael Holdings' remibetadex application in Niemann-Pick disease type C with priority review and a June 28, 2027 decision date",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "China's NMPA accepts Innovent's application for efdamrofusp alfa, a VEGF and complement fusion protein, in wet AMD",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 3,
+      "headline": "Henlius and Fosun Wanbang swap China rights: SAF-189s ALK ROS1 inhibitor in, HLX15 daratumumab biosimilar out for 300 million yuan upfront",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "FDA feedback lets Medicus Pharma start the first stage of its teverelix prostate cancer study, but the cardiovascular outcomes trial grows to about 1,200 patients",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "Japan grants orphan drug designation to Santhera and Nxera's Agamree, vamorolone, in Duchenne muscular dystrophy",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 6,
+      "headline": "Psyence BioMed signs a definitive US license, supply and distribution agreement for ibogaine with PsyLabs",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}

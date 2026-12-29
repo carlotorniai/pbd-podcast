@@ -1,0 +1,8 @@
+# Sources, 2026-12-29
+
+- FDA priority review for Rafael Holdings' remibetadex in Niemann-Pick disease type C: https://www.globenewswire.com/news-release/2026/12/28/3427660/0/en/rafael-holdings-announces-fda-acceptance-for-filing-and-granted-priority-review-of-new-drug-application-for-remibetadex-for-the-treatment-of-niemann-pick-disease-type-c.html
+- China accepts Innovent's efdamrofusp alfa application in wet AMD: https://trial.medpath.com/news/china-s-nmpa-accepts-nda-for-innovent-s-bispecific-efdamrofusp-alfa-in-namd
+- Henlius and Fosun Wanbang two-way licensing deal for SAF-189s and HLX15: https://flcube.com/henlius-and-fosun-wanbang-strike-two-way-licensing-deal-saf-189s-alk-ros1-inhibitor-licensed-in-hlx15-daratumumab-biosimilar-licensed-out-for-rmb-300-million-upfront/
+- FDA feedback on Medicus Pharma's teverelix study expands the cardiovascular trial: https://www.globenewswire.com/news-release/2026/12/28/3427673/0/en/medicus-pharma-receives-fda-feedback-supporting-initial-stage-of-teverelix-phase-2b-3-registrational-intent-advanced-prostate-cancer-study.html
+- Japan orphan designation for Santhera and Nxera's Agamree in Duchenne: https://www.streetinsider.com/Globe+Newswire/Santhera%E2%80%99s+Licensing+Partner%2C+Nxera+Pharma+Announces+AGAMREE%C2%AE+%28Vamorolone%29+has+received+Orphan+Drug+Designation+in+Japan+for+the+Treatment+of+Duchenne+Muscular+Dystrophy/27514998.html
+- Psyence BioMed signs US ibogaine license and supply agreement: https://www.globenewswire.com/news-release/2026/12/28/3427657/0/en/psyence-biomed-signs-definitive-agreement-securing-u-s-ibogaine-license-supply-and-distribution-rights.html
