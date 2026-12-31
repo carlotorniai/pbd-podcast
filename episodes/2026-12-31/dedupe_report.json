@@ -1,0 +1,48 @@
+{
+  "target_date": "2026-12-31",
+  "window_days": 7,
+  "ledger_stories": 22,
+  "results": [
+    {
+      "n": 1,
+      "headline": "Twenty-nine patient groups ask HHS to withdraw the FDA's planned direct-to-consumer drug ad rule before it is published",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "CDER closes 2026 with a record 61 novel drug approvals, passing the 59 set in 2018",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 3,
+      "headline": "Seres Therapeutics hires MTS Health Partners to explore a sale, merger or wind-down with cash into the first quarter of 2027",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "FDA ends all COVID-19 device emergency use authorizations, effective December 26",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "Rafael Holdings plans a rights offering of up to 12 million dollars after FDA accepted its remibetadex application",
+      "verdict": "FOLLOWUP",
+      "hits": [
+        {
+          "level": "FOLLOWUP",
+          "why": "declared follow up of 2026-12-29#1 with new fact"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "headline": "Biofrontera raises 7 million dollars from existing investors ahead of an early 2027 Ameluz launch in superficial basal cell carcinoma",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}
