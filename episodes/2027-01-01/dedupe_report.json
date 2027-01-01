@@ -1,0 +1,37 @@
+{
+  "target_date": "2027-01-01",
+  "window_days": 7,
+  "ledger_stories": 22,
+  "results": [
+    {
+      "n": 1,
+      "headline": "Medicare's second round of negotiated prices takes effect January 1, cutting semaglutide to 274 dollars a month",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "Samsung Biologics signs a labor agreement with its Korean union, ending a year of strikes",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 3,
+      "headline": "Chinese biotechs sign more than 220 out-licensing deals worth nearly 190 billion dollars in a record 2026",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "Matinas BioPharma closes the first part of a 5.5 million dollar private placement and names a new CFO",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "Intelligent Bio Solutions agrees to acquire its Texas partner SMARTOX in drug testing",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}
